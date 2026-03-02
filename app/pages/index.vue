@@ -3,5 +3,5 @@
 </script>
 
 <template>
-    <h1>Hello wold</h1>
+    <h1 class="text-blue-500">Hello wold</h1>
 </template>
